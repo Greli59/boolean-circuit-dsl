@@ -1,0 +1,9 @@
+testcirc eq_circuit (in1,b,c) returns (out,o2,testout)
+	out = (in1 & b)|c;
+	var = (c&in1);
+	o2 = var;
+	testout=true;
+end
+
+descr(testcirc)
+eval(testcirc, true,true,false)

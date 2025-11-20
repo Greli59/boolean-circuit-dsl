@@ -1,0 +1,7 @@
+eq_circuit (in1,in2) returns (out)
+	var = (in1&in2);
+	out = var;
+end
+
+descr()
+eval(true,true)
